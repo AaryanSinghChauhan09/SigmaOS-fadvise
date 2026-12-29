@@ -1,4 +1,4 @@
-# AGENTS.md — fadvise
+# AGENTS.md — SigmaOS-fadvise
 
 ## Build & Test
 
