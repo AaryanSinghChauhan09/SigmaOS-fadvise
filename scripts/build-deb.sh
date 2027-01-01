@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: fadvise — apply posix_fadvise advice to files/fds (util-linux port)
- SigmaOS component: fadvise — apply posix_fadvise advice to files/fds (util-linux port)
+ SigmaOS component: SigmaOS component: fadvise — apply posix_fadvise advice to files/fds (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
