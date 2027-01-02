@@ -1,6 +1,7 @@
 ## SigmaOS-fadvise
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-fadvise — Development Plan
 - [fadvise_Wiki](fadvise_Wiki.md) — SigmaOS-fadvise Component Wiki
 
 ## Fleet
